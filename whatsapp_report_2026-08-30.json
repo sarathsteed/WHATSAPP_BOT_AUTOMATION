@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Achu",
+    "phone": "918056000374",
+    "status": "sent",
+    "message": "This is a whatsapp bot. ignore it",
+    "search_query": "Achu",
+    "sent_at": "2026-08-30T13:56:52+05:30",
+    "last_3_received": [],
+    "screenshot": "C:\\Users\\SARATHSTEED\\Documents\\GenAI_Projects\\Whatsapp_bot\\whatsapp_screenshots\\2026-08-30_Achu.png",
+    "error": ""
+  },
+  {
+    "name": "Sarath kumar P (You)",
+    "phone": "918056438422",
+    "status": "sent",
+    "message": "This is a whatsapp bot. ignore it",
+    "search_query": "direct-phone:918056438422",
+    "sent_at": "2026-08-30T13:58:46+05:30",
+    "last_3_received": [],
+    "screenshot": "C:\\Users\\SARATHSTEED\\Documents\\GenAI_Projects\\Whatsapp_bot\\whatsapp_screenshots\\2026-08-30_Sarath_kumar_P_You.png",
+    "error": ""
+  }
+]
